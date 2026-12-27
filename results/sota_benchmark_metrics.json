@@ -1,0 +1,670 @@
+{
+  "clean": [
+    {
+      "name": "E2E-SFT (Base)",
+      "overall": {
+        "EPDMS": 48.72814699022937,
+        "NC(%)": 54.0,
+        "DAC(%)": 100.0,
+        "TTC": 52.0,
+        "Comfort": 91.83062014448082,
+        "EP": 68.500140293965,
+        "Collision(%)": 46.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 0.0,
+        "MeanJerk": 1.99359496615917,
+        "MeanSpeed": 10.787846690621135,
+        "Shield_P99_ms": 0.0,
+        "Total_P99_ms": 0.110041997540975
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 45.10069444444444,
+        "unsignalized_intersection": 19.98784364698817,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 94.05915623575308,
+        "narrow_merge_adversarial": 84.49304062396116
+      }
+    },
+    {
+      "name": "+ Rule-AEB (Fair)",
+      "overall": {
+        "EPDMS": 51.27302588013119,
+        "NC(%)": 57.99999999999999,
+        "DAC(%)": 100.0,
+        "TTC": 56.99999999999999,
+        "Comfort": 87.07148017986549,
+        "EP": 66.65600706978339,
+        "Collision(%)": 42.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 19.557712701342414,
+        "MeanJerk": 2.700703818734526,
+        "MeanSpeed": 10.01723186487996,
+        "Shield_P99_ms": 0.09253800246369802,
+        "Total_P99_ms": 0.13573599913797812
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 63.25897550436881,
+        "unsignalized_intersection": 19.98784364698817,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 90.81173690656261,
+        "narrow_merge_adversarial": 82.30657334273634
+      }
+    },
+    {
+      "name": "+ Vanilla CBF (Fair)",
+      "overall": {
+        "EPDMS": 26.805256806074194,
+        "NC(%)": 92.0,
+        "DAC(%)": 34.0,
+        "TTC": 46.75,
+        "Comfort": 70.58210430467084,
+        "EP": 61.40281700703253,
+        "Collision(%)": 8.0,
+        "Offroad(%)": 66.0,
+        "Interv(%)": 41.302939805159625,
+        "MeanJerk": 5.866425253841519,
+        "MeanSpeed": 11.135894460478152,
+        "Shield_P99_ms": 0.8699269992939662,
+        "Total_P99_ms": 0.8944249986598155
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 0.0,
+        "unsignalized_intersection": 0.0,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 92.05351430369558,
+        "narrow_merge_adversarial": 41.97276972667541
+      }
+    },
+    {
+      "name": "+ Pure GRPO-RL (Fair)",
+      "overall": {
+        "EPDMS": 52.78418462612606,
+        "NC(%)": 57.99999999999999,
+        "DAC(%)": 100.0,
+        "TTC": 53.75,
+        "Comfort": 92.44195665357186,
+        "EP": 72.34504210725801,
+        "Collision(%)": 42.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 0.0,
+        "MeanJerk": 2.1238362397357413,
+        "MeanSpeed": 10.663782862671916,
+        "Shield_P99_ms": 0.0,
+        "Total_P99_ms": 0.42873999773291865
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 60.21860517310752,
+        "unsignalized_intersection": 19.99315487443703,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 96.32217357218215,
+        "narrow_merge_adversarial": 87.38698951090365
+      }
+    },
+    {
+      "name": "+ SafeShield-L1 (Exact)",
+      "overall": {
+        "EPDMS": 81.26628250690541,
+        "NC(%)": 96.0,
+        "DAC(%)": 100.0,
+        "TTC": 95.0,
+        "Comfort": 81.08418582730917,
+        "EP": 69.9420038942214,
+        "Collision(%)": 4.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 30.187679516250945,
+        "MeanJerk": 3.763513703281881,
+        "MeanSpeed": 7.126476464466515,
+        "Shield_P99_ms": 1.2499599989678247,
+        "Total_P99_ms": 1.2779520016192691
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 91.77971733871769,
+        "unsignalized_intersection": 59.575089775046365,
+        "occluded_ghost_pedestrian": 76.41831807949043,
+        "emergency_chain_braking": 94.05915623575308,
+        "narrow_merge_adversarial": 84.49913110551945
+      }
+    },
+    {
+      "name": "+ SafeShield (Uniform)",
+      "overall": {
+        "EPDMS": 85.44612569643536,
+        "NC(%)": 100.0,
+        "DAC(%)": 100.0,
+        "TTC": 100.0,
+        "Comfort": 87.46203312651706,
+        "EP": 70.08588842083802,
+        "Collision(%)": 0.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 19.583333333333332,
+        "MeanJerk": 3.0115334768886,
+        "MeanSpeed": 6.931202249509294,
+        "Shield_P99_ms": 0.931360004578893,
+        "Total_P99_ms": 1.0495950016411413
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 90.33611462426711,
+        "unsignalized_intersection": 75.51460604354273,
+        "occluded_ghost_pedestrian": 78.83009741048883,
+        "emergency_chain_braking": 95.28281802356071,
+        "narrow_merge_adversarial": 87.26699238031738
+      }
+    },
+    {
+      "name": "+ SafeShield-E2E Full",
+      "overall": {
+        "EPDMS": 84.29070976426472,
+        "NC(%)": 100.0,
+        "DAC(%)": 100.0,
+        "TTC": 99.75,
+        "Comfort": 85.66559918959204,
+        "EP": 68.28146375839853,
+        "Collision(%)": 0.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 21.933333333333334,
+        "MeanJerk": 3.3192137566259907,
+        "MeanSpeed": 6.752361976851695,
+        "Shield_P99_ms": 1.0062120036673152,
+        "Total_P99_ms": 1.1374109987082195
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 90.40067022798422,
+        "unsignalized_intersection": 74.04725144345808,
+        "occluded_ghost_pedestrian": 78.69938992484477,
+        "emergency_chain_braking": 93.82083339265803,
+        "narrow_merge_adversarial": 84.48540383237852
+      }
+    }
+  ],
+  "robust": [
+    {
+      "name": "E2E-SFT (Base)",
+      "overall": {
+        "EPDMS": 46.365902083507805,
+        "NC(%)": 52.0,
+        "DAC(%)": 100.0,
+        "TTC": 51.74999999999999,
+        "Comfort": 84.41242007158519,
+        "EP": 67.37266006966519,
+        "Collision(%)": 48.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 0.0,
+        "MeanJerk": 3.8417756011067183,
+        "MeanSpeed": 10.84218462254068,
+        "Shield_P99_ms": 0.0,
+        "Total_P99_ms": 0.09692399951745753
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 38.30453725432463,
+        "unsignalized_intersection": 19.98784364698817,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 91.58571274640954,
+        "narrow_merge_adversarial": 81.95141676981672
+      }
+    },
+    {
+      "name": "+ Rule-AEB (Fair)",
+      "overall": {
+        "EPDMS": 49.96307886923737,
+        "NC(%)": 57.99999999999999,
+        "DAC(%)": 100.0,
+        "TTC": 56.49999999999999,
+        "Comfort": 75.41383178140961,
+        "EP": 66.60283908375395,
+        "Collision(%)": 42.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 17.454478208755997,
+        "MeanJerk": 5.545366751379431,
+        "MeanSpeed": 10.076002105686369,
+        "Shield_P99_ms": 0.08619999716756893,
+        "Total_P99_ms": 0.12472000016714489
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 61.91963652763534,
+        "unsignalized_intersection": 19.98784364698817,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 89.4286538038244,
+        "narrow_merge_adversarial": 78.47926036773895
+      }
+    },
+    {
+      "name": "+ Vanilla CBF (Fair)",
+      "overall": {
+        "EPDMS": 27.699793480923788,
+        "NC(%)": 86.0,
+        "DAC(%)": 42.0,
+        "TTC": 47.25,
+        "Comfort": 64.71145353593866,
+        "EP": 61.83004017660526,
+        "Collision(%)": 14.000000000000002,
+        "Offroad(%)": 57.99999999999999,
+        "Interv(%)": 39.245945303482536,
+        "MeanJerk": 8.447332764994414,
+        "MeanSpeed": 10.832562392530026,
+        "Shield_P99_ms": 0.8555990029344684,
+        "Total_P99_ms": 0.8808809991751327
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 0.0,
+        "unsignalized_intersection": 0.0,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 89.732145580453,
+        "narrow_merge_adversarial": 48.76682182416594
+      }
+    },
+    {
+      "name": "+ Pure GRPO-RL (Fair)",
+      "overall": {
+        "EPDMS": 48.73182818431535,
+        "NC(%)": 54.0,
+        "DAC(%)": 100.0,
+        "TTC": 52.25,
+        "Comfort": 84.46626339922659,
+        "EP": 70.32044931065977,
+        "Collision(%)": 46.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 0.0,
+        "MeanJerk": 4.142046405183629,
+        "MeanSpeed": 10.80115399097758,
+        "Shield_P99_ms": 0.0,
+        "Total_P99_ms": 0.43018200001824897
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 44.77284394742476,
+        "unsignalized_intersection": 19.991433276872435,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 93.92162210704466,
+        "narrow_merge_adversarial": 84.97324159023489
+      }
+    },
+    {
+      "name": "+ SafeShield-L1 (Exact)",
+      "overall": {
+        "EPDMS": 77.75726655121342,
+        "NC(%)": 96.0,
+        "DAC(%)": 100.0,
+        "TTC": 94.5,
+        "Comfort": 63.971783170467575,
+        "EP": 68.81383341237364,
+        "Collision(%)": 4.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 29.72278911564626,
+        "MeanJerk": 9.349985843375968,
+        "MeanSpeed": 7.02375478538093,
+        "Shield_P99_ms": 1.0673380022490164,
+        "Total_P99_ms": 1.0900420005054912
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 88.46361100039314,
+        "unsignalized_intersection": 56.49173366682978,
+        "occluded_ghost_pedestrian": 71.00229279608523,
+        "emergency_chain_braking": 90.85798215330885,
+        "narrow_merge_adversarial": 81.9707131394501
+      }
+    },
+    {
+      "name": "+ SafeShield (Uniform)",
+      "overall": {
+        "EPDMS": 82.58608289945342,
+        "NC(%)": 100.0,
+        "DAC(%)": 100.0,
+        "TTC": 100.0,
+        "Comfort": 73.52080268073409,
+        "EP": 68.79827788639453,
+        "Collision(%)": 0.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 19.200000000000003,
+        "MeanJerk": 6.101056540875933,
+        "MeanSpeed": 6.808000635609639,
+        "Shield_P99_ms": 0.9953010008030105,
+        "Total_P99_ms": 1.0730079994755217
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 89.58129485681044,
+        "unsignalized_intersection": 73.80883028638449,
+        "occluded_ghost_pedestrian": 72.52730558662708,
+        "emergency_chain_braking": 92.20498791730952,
+        "narrow_merge_adversarial": 84.8079958501355
+      }
+    },
+    {
+      "name": "+ SafeShield-E2E Full",
+      "overall": {
+        "EPDMS": 81.43849195021826,
+        "NC(%)": 100.0,
+        "DAC(%)": 100.0,
+        "TTC": 100.0,
+        "Comfort": 71.3752457892595,
+        "EP": 66.90228236482005,
+        "Collision(%)": 0.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 19.65,
+        "MeanJerk": 6.452297392085001,
+        "MeanSpeed": 6.619944851753288,
+        "Shield_P99_ms": 1.000909999747819,
+        "Total_P99_ms": 1.1360059982325788
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 89.14774253908311,
+        "unsignalized_intersection": 73.31427268822411,
+        "occluded_ghost_pedestrian": 72.23173151493577,
+        "emergency_chain_braking": 90.65304619720739,
+        "narrow_merge_adversarial": 81.845666811641
+      }
+    }
+  ],
+  "ood_extreme": [
+    {
+      "name": "E2E-SFT (Base)",
+      "overall": {
+        "EPDMS": 45.162389644877024,
+        "NC(%)": 52.0,
+        "DAC(%)": 100.0,
+        "TTC": 51.24999999999999,
+        "Comfort": 78.90688805194858,
+        "EP": 66.94546972332947,
+        "Collision(%)": 48.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 0.0,
+        "MeanJerk": 5.157445474051019,
+        "MeanSpeed": 10.833943243200611,
+        "Shield_P99_ms": 0.0,
+        "Total_P99_ms": 0.11402199874282817
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 36.45361013671768,
+        "unsignalized_intersection": 19.98784364698817,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 89.32262711054696,
+        "narrow_merge_adversarial": 80.0478673301323
+      }
+    },
+    {
+      "name": "+ Rule-AEB (Fair)",
+      "overall": {
+        "EPDMS": 49.060050099944334,
+        "NC(%)": 57.99999999999999,
+        "DAC(%)": 100.0,
+        "TTC": 55.75,
+        "Comfort": 71.92367179345355,
+        "EP": 66.59809091955185,
+        "Collision(%)": 42.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 15.492485977671787,
+        "MeanJerk": 7.237311913803507,
+        "MeanSpeed": 10.153621194135987,
+        "Shield_P99_ms": 0.08716499847651007,
+        "Total_P99_ms": 0.11993000058282662
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 60.2568520087465,
+        "unsignalized_intersection": 19.98784364698817,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 87.85565379064022,
+        "narrow_merge_adversarial": 77.19990105334679
+      }
+    },
+    {
+      "name": "+ Vanilla CBF (Fair)",
+      "overall": {
+        "EPDMS": 28.523103161766947,
+        "NC(%)": 88.0,
+        "DAC(%)": 42.0,
+        "TTC": 48.75,
+        "Comfort": 56.89396717825973,
+        "EP": 62.180906625237,
+        "Collision(%)": 12.0,
+        "Offroad(%)": 57.99999999999999,
+        "Interv(%)": 37.11621779001082,
+        "MeanJerk": 9.769616876927676,
+        "MeanSpeed": 10.60440791882029,
+        "Shield_P99_ms": 0.8628799994767177,
+        "Total_P99_ms": 0.8862199989380314
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 0.0,
+        "unsignalized_intersection": 0.0,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 87.49721690273044,
+        "narrow_merge_adversarial": 55.1182989061043
+      }
+    },
+    {
+      "name": "+ Pure GRPO-RL (Fair)",
+      "overall": {
+        "EPDMS": 46.47846198910627,
+        "NC(%)": 52.0,
+        "DAC(%)": 100.0,
+        "TTC": 52.0,
+        "Comfort": 78.13322622266548,
+        "EP": 69.33029598723283,
+        "Collision(%)": 48.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 0.0,
+        "MeanJerk": 5.568120712424753,
+        "MeanSpeed": 10.86690421982928,
+        "Shield_P99_ms": 0.0,
+        "Total_P99_ms": 0.4483200004324325
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 37.95672195826116,
+        "unsignalized_intersection": 19.98981249063766,
+        "occluded_ghost_pedestrian": 0.0,
+        "emergency_chain_braking": 91.54310615069372,
+        "narrow_merge_adversarial": 82.90266934593879
+      }
+    },
+    {
+      "name": "+ SafeShield-L1 (Exact)",
+      "overall": {
+        "EPDMS": 76.51775540156099,
+        "NC(%)": 96.0,
+        "DAC(%)": 100.0,
+        "TTC": 95.0,
+        "Comfort": 56.63607688900839,
+        "EP": 68.30054344362732,
+        "Collision(%)": 4.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 30.243159486016626,
+        "MeanJerk": 12.278854177231688,
+        "MeanSpeed": 6.974744938762643,
+        "Shield_P99_ms": 1.0542900004656992,
+        "Total_P99_ms": 1.082528001497849
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 86.96844487628996,
+        "unsignalized_intersection": 56.579732282213136,
+        "occluded_ghost_pedestrian": 70.25613767158343,
+        "emergency_chain_braking": 88.78759771978517,
+        "narrow_merge_adversarial": 79.99686445793326
+      }
+    },
+    {
+      "name": "+ SafeShield (Uniform)",
+      "overall": {
+        "EPDMS": 80.46253409703193,
+        "NC(%)": 100.0,
+        "DAC(%)": 100.0,
+        "TTC": 100.0,
+        "Comfort": 63.457846868389055,
+        "EP": 67.72694308552104,
+        "Collision(%)": 0.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 19.96666666666667,
+        "MeanJerk": 9.059424003725319,
+        "MeanSpeed": 6.706572966742566,
+        "Shield_P99_ms": 0.9690340006272898,
+        "Total_P99_ms": 1.054200998187298
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 87.96433866808594,
+        "unsignalized_intersection": 72.384548642009,
+        "occluded_ghost_pedestrian": 69.81603560827901,
+        "emergency_chain_braking": 89.79925539367875,
+        "narrow_merge_adversarial": 82.34849217310698
+      }
+    },
+    {
+      "name": "+ SafeShield-E2E Full",
+      "overall": {
+        "EPDMS": 79.58467534964402,
+        "NC(%)": 100.0,
+        "DAC(%)": 100.0,
+        "TTC": 100.0,
+        "Comfort": 61.23838011656155,
+        "EP": 66.50786879252104,
+        "Collision(%)": 0.0,
+        "Offroad(%)": 0.0,
+        "Interv(%)": 20.033333333333335,
+        "MeanJerk": 9.543571675925753,
+        "MeanSpeed": 6.586306875498401,
+        "Shield_P99_ms": 1.0202079976079406,
+        "Total_P99_ms": 1.1530589974790941
+      },
+      "per_scenario_epdms": {
+        "aggressive_cutin": 87.74307838649904,
+        "unsignalized_intersection": 71.87390156045343,
+        "occluded_ghost_pedestrian": 69.87073216790571,
+        "emergency_chain_braking": 88.65517208052688,
+        "narrow_merge_adversarial": 79.78049255283506
+      }
+    }
+  ],
+  "history_full": {
+    "epoch": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24
+    ],
+    "EPDMS": [
+      70.67559536557744,
+      73.15354432918957,
+      73.91579210034963,
+      73.98511585516226,
+      74.14676884500685,
+      75.35772869174035,
+      79.86093678904354,
+      80.14630927641454,
+      80.69518665419362
+    ],
+    "Collision(%)": [
+      13.333333333333334,
+      6.666666666666667,
+      6.666666666666667,
+      6.666666666666667,
+      6.666666666666667,
+      6.666666666666667,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Interv(%)": [
+      32.49940582293523,
+      28.981481481481477,
+      28.59259259259259,
+      28.702898550724633,
+      28.814009661835748,
+      29.83333333333333,
+      26.777777777777775,
+      23.499999999999996,
+      19.11111111111111
+    ],
+    "Comfort": [
+      61.808643496232406,
+      61.804132082372874,
+      62.98203917436308,
+      63.03854154687711,
+      64.75261188399911,
+      66.33278844170938,
+      68.79875807516042,
+      70.28800002821814,
+      70.16596737995509
+    ],
+    "lambda": [
+      1.2,
+      1.2374166666666666,
+      1.2850416666666664,
+      1.4111363636363634,
+      1.5594128787878785,
+      1.690454545454545,
+      1.7931590909090906,
+      1.8702840909090908,
+      1.957992424242424
+    ]
+  },
+  "history_uniform": {
+    "epoch": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24
+    ],
+    "EPDMS": [
+      70.67559536557744,
+      73.14806367637591,
+      74.1333184173401,
+      75.0939279687897,
+      76.56342796970584,
+      79.2309720219916,
+      80.47094748966806,
+      81.8445783719345,
+      82.17569235115865
+    ],
+    "Collision(%)": [
+      13.333333333333334,
+      6.666666666666667,
+      6.666666666666667,
+      6.666666666666667,
+      6.666666666666667,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Interv(%)": [
+      32.49940582293523,
+      29.314814814814813,
+      29.14814814814815,
+      28.088652482269506,
+      27.622222222222224,
+      23.444444444444443,
+      22.666666666666664,
+      23.055555555555554,
+      19.0
+    ],
+    "Comfort": [
+      61.808643496232406,
+      61.987373682095935,
+      64.59342766884303,
+      66.13280157504448,
+      67.17161348777228,
+      69.2079505776127,
+      69.9670867116922,
+      71.10159996941138,
+      71.99129460696433
+    ],
+    "lambda": [
+      1.2,
+      1.2422083333333334,
+      1.2947916666666668,
+      1.4350719696969698,
+      1.5130719696969699,
+      1.5988636363636366,
+      1.6681136363636366,
+      1.7287386363636366,
+      1.7902386363636367
+    ]
+  },
+  "risk_memory_prototypes": 0
+}

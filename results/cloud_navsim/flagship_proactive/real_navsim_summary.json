@@ -1,0 +1,357 @@
+{
+  "meta": {
+    "num_scenes": 83,
+    "num_logs": 14,
+    "logs": [
+      "2021.06.09.14.58.55_veh-35_01894_02311",
+      "2021.06.09.17.23.18_veh-38_02526_03027",
+      "2021.06.14.16.32.09_veh-35_05038_05402",
+      "2021.06.28.16.29.11_veh-38_01415_01821",
+      "2021.06.28.16.57.59_veh-26_00016_00484",
+      "2021.07.16.20.45.29_veh-35_01095_01486",
+      "2021.08.24.13.12.55_veh-45_00386_00472",
+      "2021.08.30.14.54.34_veh-40_00439_00835",
+      "2021.10.01.19.16.42_veh-28_02011_02410",
+      "2021.10.01.19.16.42_veh-28_03307_03808",
+      "2021.10.05.07.10.04_veh-52_01442_01802",
+      "2021.10.11.02.57.41_veh-50_00352_00535",
+      "2021.10.11.02.57.41_veh-50_01522_02088",
+      "2021.10.11.07.12.18_veh-50_00211_00304"
+    ],
+    "checkpoint": "/root/autodl-tmp/ws/checkpoints/diffusiondrive_navsim_88p1_PDMS.ckpt",
+    "device": "NVIDIA RTX 6000D",
+    "using_cpp_backend": true,
+    "e2e_forward_p50_ms": 20.511014387011528,
+    "e2e_forward_p99_ms": 88.46177514642477,
+    "shield_full_wrapper_p50_ms": 1.3998504728078842,
+    "shield_full_wrapper_p99_ms": 10.078374538570642
+  },
+  "tracks": {
+    "clean_dd_orig": {
+      "score": 91.06508981962517,
+      "no_at_fault_collisions": 98.79518072289156,
+      "drivable_area_compliance": 98.79518072289156,
+      "ego_progress": 83.1345288201125,
+      "time_to_collision_within_bound": 97.59036144578313,
+      "comfort": 100.0,
+      "intervention_rate_pct": 0.0
+    },
+    "clean_dd_rule_aeb": {
+      "score": 85.7227416708204,
+      "no_at_fault_collisions": 97.59036144578313,
+      "drivable_area_compliance": 98.79518072289156,
+      "ego_progress": 71.99964025093281,
+      "time_to_collision_within_bound": 97.59036144578313,
+      "comfort": 100.0,
+      "intervention_rate_pct": 13.253012048192772
+    },
+    "clean_dd_safeshield": {
+      "score": 89.07029771280851,
+      "no_at_fault_collisions": 97.59036144578313,
+      "drivable_area_compliance": 98.79518072289156,
+      "ego_progress": 80.0337747517043,
+      "time_to_collision_within_bound": 97.59036144578313,
+      "comfort": 100.0,
+      "intervention_rate_pct": 7.228915662650602,
+      "shield_p50_ms": 1.3066157698631287,
+      "shield_p99_ms": 8.234669715166087
+    },
+    "stress_dd_orig": {
+      "score": 86.58453600067875,
+      "no_at_fault_collisions": 95.18072289156626,
+      "drivable_area_compliance": 98.79518072289156,
+      "ego_progress": 79.85107917271333,
+      "time_to_collision_within_bound": 91.56626506024097,
+      "comfort": 100.0,
+      "intervention_rate_pct": 0.0
+    },
+    "stress_dd_rule_aeb": {
+      "score": 82.47356921942307,
+      "no_at_fault_collisions": 95.18072289156626,
+      "drivable_area_compliance": 98.79518072289156,
+      "ego_progress": 69.26186733143463,
+      "time_to_collision_within_bound": 93.97590361445783,
+      "comfort": 98.79518072289156,
+      "intervention_rate_pct": 18.072289156626507
+    },
+    "stress_dd_safeshield": {
+      "score": 85.55962924365926,
+      "no_at_fault_collisions": 95.18072289156626,
+      "drivable_area_compliance": 98.79518072289156,
+      "ego_progress": 76.1864836787581,
+      "time_to_collision_within_bound": 93.97590361445783,
+      "comfort": 100.0,
+      "intervention_rate_pct": 7.228915662650602,
+      "shield_p50_ms": 1.3852715492248535,
+      "shield_p99_ms": 7.872794568538655
+    },
+    "severe_dd_orig": {
+      "score": 52.22472731721647,
+      "no_at_fault_collisions": 74.69879518072288,
+      "drivable_area_compliance": 77.10843373493977,
+      "ego_progress": 56.905610621560484,
+      "time_to_collision_within_bound": 63.85542168674698,
+      "comfort": 81.92771084337349,
+      "intervention_rate_pct": 0.0
+    },
+    "severe_dd_rule_aeb": {
+      "score": 65.46334228991263,
+      "no_at_fault_collisions": 95.18072289156626,
+      "drivable_area_compliance": 81.92771084337349,
+      "ego_progress": 54.22045523073006,
+      "time_to_collision_within_bound": 91.56626506024097,
+      "comfort": 85.54216867469879,
+      "intervention_rate_pct": 40.963855421686745
+    },
+    "severe_dd_safeshield": {
+      "score": 61.82141318072693,
+      "no_at_fault_collisions": 87.95180722891565,
+      "drivable_area_compliance": 79.51807228915662,
+      "ego_progress": 53.91356030844343,
+      "time_to_collision_within_bound": 83.13253012048193,
+      "comfort": 85.54216867469879,
+      "intervention_rate_pct": 32.53012048192771,
+      "shield_p50_ms": 2.2641178220510483,
+      "shield_p99_ms": 10.5376186221838
+    },
+    "stale1000ms_dd_orig": {
+      "score": 85.8807572140546,
+      "no_at_fault_collisions": 97.59036144578313,
+      "drivable_area_compliance": 93.97590361445783,
+      "ego_progress": 77.9210462293937,
+      "time_to_collision_within_bound": 96.3855421686747,
+      "comfort": 100.0,
+      "intervention_rate_pct": 0.0
+    },
+    "stale1000ms_dd_rule_aeb": {
+      "score": 80.58703439003551,
+      "no_at_fault_collisions": 96.3855421686747,
+      "drivable_area_compliance": 93.97590361445783,
+      "ego_progress": 66.90285843969967,
+      "time_to_collision_within_bound": 96.3855421686747,
+      "comfort": 100.0,
+      "intervention_rate_pct": 13.253012048192772
+    },
+    "stale1000ms_dd_safeshield": {
+      "score": 83.45507740934399,
+      "no_at_fault_collisions": 96.3855421686747,
+      "drivable_area_compliance": 93.97590361445783,
+      "ego_progress": 73.78616168604,
+      "time_to_collision_within_bound": 96.3855421686747,
+      "comfort": 100.0,
+      "intervention_rate_pct": 8.433734939759036,
+      "shield_p50_ms": 1.2550242245197296,
+      "shield_p99_ms": 7.419118322432036
+    }
+  },
+  "top_rescues": {
+    "clean": [
+      {
+        "token": "00f53a22cb3e5bd6",
+        "orig_pdms": 88.22,
+        "safe_pdms": 88.22,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "02e78191bf845092",
+        "orig_pdms": 92.59,
+        "safe_pdms": 92.59,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "04135bd8a81759fa",
+        "orig_pdms": 88.57,
+        "safe_pdms": 88.57,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "077e96d483225276",
+        "orig_pdms": 93.14,
+        "safe_pdms": 93.14,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "09b2b571bb63520c",
+        "orig_pdms": 94.95,
+        "safe_pdms": 94.95,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      }
+    ],
+    "stress": [
+      {
+        "token": "f62055fb4d8153a6",
+        "orig_pdms": 0.0,
+        "safe_pdms": 82.16,
+        "delta_pdms": 82.16,
+        "orig_nc": 0.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "f30a714dd2af598d",
+        "orig_pdms": 57.21,
+        "safe_pdms": 71.11,
+        "delta_pdms": 13.9,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "00f53a22cb3e5bd6",
+        "orig_pdms": 92.45,
+        "safe_pdms": 92.45,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "02e78191bf845092",
+        "orig_pdms": 87.09,
+        "safe_pdms": 87.09,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "04135bd8a81759fa",
+        "orig_pdms": 90.21,
+        "safe_pdms": 90.21,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      }
+    ],
+    "severe": [
+      {
+        "token": "22a56bd67d9c5183",
+        "orig_pdms": 0.0,
+        "safe_pdms": 100.0,
+        "delta_pdms": 100.0,
+        "orig_nc": 0.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "299305dd47bc5d38",
+        "orig_pdms": 0.0,
+        "safe_pdms": 100.0,
+        "delta_pdms": 100.0,
+        "orig_nc": 0.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "9228a7e1115d5bcd",
+        "orig_pdms": 0.0,
+        "safe_pdms": 100.0,
+        "delta_pdms": 100.0,
+        "orig_nc": 0.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "cf8a7ca3e5d95343",
+        "orig_pdms": 0.0,
+        "safe_pdms": 100.0,
+        "delta_pdms": 100.0,
+        "orig_nc": 0.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "f8e205ba18865d15",
+        "orig_pdms": 0.0,
+        "safe_pdms": 100.0,
+        "delta_pdms": 100.0,
+        "orig_nc": 0.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      }
+    ],
+    "stale1000ms": [
+      {
+        "token": "00f53a22cb3e5bd6",
+        "orig_pdms": 88.87,
+        "safe_pdms": 88.87,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "02e78191bf845092",
+        "orig_pdms": 92.33,
+        "safe_pdms": 92.33,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "04135bd8a81759fa",
+        "orig_pdms": 89.73,
+        "safe_pdms": 89.73,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "077e96d483225276",
+        "orig_pdms": 93.86,
+        "safe_pdms": 93.86,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      },
+      {
+        "token": "09b2b571bb63520c",
+        "orig_pdms": 95.07,
+        "safe_pdms": 95.07,
+        "delta_pdms": 0.0,
+        "orig_nc": 100.0,
+        "safe_nc": 100.0,
+        "orig_dac": 100.0,
+        "safe_dac": 100.0
+      }
+    ]
+  }
+}
